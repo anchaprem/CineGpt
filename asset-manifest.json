@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/cineGpt/static/css/main.c4e5c9be.css",
-    "main.js": "/cineGpt/static/js/main.abcfe841.js",
-    "static/js/453.d5ce08ef.chunk.js": "/cineGpt/static/js/453.d5ce08ef.chunk.js",
-    "index.html": "/cineGpt/index.html",
-    "main.c4e5c9be.css.map": "/cineGpt/static/css/main.c4e5c9be.css.map",
-    "main.abcfe841.js.map": "/cineGpt/static/js/main.abcfe841.js.map",
-    "453.d5ce08ef.chunk.js.map": "/cineGpt/static/js/453.d5ce08ef.chunk.js.map"
+    "main.css": "/CineGpt/static/css/main.c4e5c9be.css",
+    "main.js": "/CineGpt/static/js/main.459623a9.js",
+    "static/js/453.d5ce08ef.chunk.js": "/CineGpt/static/js/453.d5ce08ef.chunk.js",
+    "index.html": "/CineGpt/index.html",
+    "main.c4e5c9be.css.map": "/CineGpt/static/css/main.c4e5c9be.css.map",
+    "main.459623a9.js.map": "/CineGpt/static/js/main.459623a9.js.map",
+    "453.d5ce08ef.chunk.js.map": "/CineGpt/static/js/453.d5ce08ef.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.c4e5c9be.css",
-    "static/js/main.abcfe841.js"
+    "static/js/main.459623a9.js"
   ]
 }
