@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/cineGpt/static/css/main.c4e5c9be.css",
-    "main.js": "/cineGpt/static/js/main.1bc54162.js",
+    "main.js": "/cineGpt/static/js/main.abcfe841.js",
     "static/js/453.d5ce08ef.chunk.js": "/cineGpt/static/js/453.d5ce08ef.chunk.js",
     "index.html": "/cineGpt/index.html",
     "main.c4e5c9be.css.map": "/cineGpt/static/css/main.c4e5c9be.css.map",
-    "main.1bc54162.js.map": "/cineGpt/static/js/main.1bc54162.js.map",
+    "main.abcfe841.js.map": "/cineGpt/static/js/main.abcfe841.js.map",
     "453.d5ce08ef.chunk.js.map": "/cineGpt/static/js/453.d5ce08ef.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.c4e5c9be.css",
-    "static/js/main.1bc54162.js"
+    "static/js/main.abcfe841.js"
   ]
 }
