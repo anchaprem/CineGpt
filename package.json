@@ -2,7 +2,7 @@
   "name": "cinegpt",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://anchaprem.github.io/cinegpt",
+  "homepage": "https://anchaprem.github.io/CineGpt",
   "dependencies": {
     "@google/genai": "^1.14.0",
     "@google/generative-ai": "^0.24.1",
