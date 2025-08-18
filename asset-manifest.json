@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cinegpt/static/css/main.c4e5c9be.css",
+    "main.js": "/cinegpt/static/js/main.d0f898fc.js",
+    "static/js/453.d5ce08ef.chunk.js": "/cinegpt/static/js/453.d5ce08ef.chunk.js",
+    "index.html": "/cinegpt/index.html",
+    "main.c4e5c9be.css.map": "/cinegpt/static/css/main.c4e5c9be.css.map",
+    "main.d0f898fc.js.map": "/cinegpt/static/js/main.d0f898fc.js.map",
+    "453.d5ce08ef.chunk.js.map": "/cinegpt/static/js/453.d5ce08ef.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c4e5c9be.css",
+    "static/js/main.d0f898fc.js"
+  ]
+}
